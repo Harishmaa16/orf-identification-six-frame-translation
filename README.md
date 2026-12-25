@@ -4,9 +4,45 @@
 
 This repository documents a practical bioinformatics learning exercise focused on Open Reading Frame (ORF) identification and six-frame translation using two online bioinformatics tools: **NCBI ORF Finder** and **ExPASy Translate**.
 
-The exercise was undertaken following an introductory webinar on ORF prediction. While I was already familiar with NCBI ORF Finder, the webinar introduced me to ExPASy Translate, which I subsequently explored using a nucleotide sequence to understand its six-frame translation capabilities.
+The exercise was undertaken following an introductory workshop on ORF prediction. While I was already familiar with NCBI ORF Finder, the workshop introduced me to ExPASy Translate, which I subsequently explored using a nucleotide sequence to understand its six-frame translation capabilities.
 
-## 2. Objective
+## 2. Workshop Background and Learning Context
+
+This practical exercise was inspired by an introductory workshop titled **"Bioinformatics Workshop — ORF Prediction"**, conducted on **November 6, 2026**, by **SciPraX EdTech (SCIPRAX – Nurturing Future Scientists)** under the **Bio-Career Catalyst initiative** (DPIIT, MSME, as stated on the certificate).
+
+The session was presented by **V Naveen Kumar, Co-Founder and CTO of SciPraX**, who introduced the fundamental concepts of Open Reading Frames (ORFs), their biological significance, and their identification using online bioinformatics tools.
+
+### Key Topics Covered During the Workshop
+
+- Introduction to Open Reading Frames (ORFs) and their biological significance.
+- Understanding why ORF identification is important in sequence analysis.
+- Identifying potential ORFs using NCBI ORF Finder.
+- Exploring nucleotide sequence translation using ExPASy Translate.
+
+### My Learning Experience
+
+Although I was already familiar with NCBI ORF Finder, the workshop introduced me to **ExPASy Translate**, which was a new tool for me.
+
+I subsequently explored the tool using an *Escherichia coli* plasmid sequence containing the *lacZ* gene (NCBI Accession: E00696.1).
+
+This hands-on exercise helped me understand six-frame translation, visualize possible reading frames, and compare the outputs of NCBI ORF Finder and ExPASy Translate.
+
+The repository documents my practical implementation and observations following the workshop.
+
+### Workshop Details
+
+| Particulars | Details |
+|---|---|
+| Workshop | Bioinformatics Workshop — ORF Prediction |
+| Organiser | SciPraX EdTech |
+| Initiative | Bio-Career Catalyst |
+| Date | November 6, 2026 |
+| Speaker | V Naveen Kumar |
+| Designation | Co-Founder & CTO, SciPraX |
+| Certificate | Certificate of Participation |
+| Certificate ID | SPX/BCC_BIF_ORF/11-2026 |
+
+## 3. Objective
 
 - To understand the concept and biological significance of Open Reading Frames.
 - To perform ORF identification using NCBI ORF Finder.
@@ -14,7 +50,7 @@ The exercise was undertaken following an introductory webinar on ORF prediction.
 - To compare the outputs and functionalities of both tools.
 - To understand how reading frames, genetic codes and translation settings influence sequence analysis.
 
-## 3. Dataset Information
+## 4. Dataset Information
 
 | Parameter | Details |
 |---|---|
@@ -27,7 +63,7 @@ The exercise was undertaken following an introductory webinar on ORF prediction.
 
 The nucleotide sequence was retrieved from the NCBI Nucleotide Database using accession number E00696.1 and saved in FASTA format for further analysis.
 
-## 4. Tools Used
+## 5. Tools Used
 
 ### NCBI ORF Finder
 NCBI ORF Finder was used to identify potential open reading frames in the nucleotide sequence. The analysis included both strands, with genetic code 11 and a minimum ORF length of 600 nucleotides.
@@ -35,9 +71,9 @@ NCBI ORF Finder was used to identify potential open reading frames in the nucleo
 ### ExPASy Translate
 ExPASy Translate was explored to perform six-frame translation of the nucleotide sequence. Both forward and reverse strands were selected to visualize the possible amino-acid translations across all six reading frames.
 
-## 5. Results and Screenshots
+## 6. Results and Screenshots
 
-### 5.1 NCBI ORF Finder
+### 6.1 NCBI ORF Finder
 
 The nucleotide sequence was analysed using NCBI ORF Finder to identify potential open reading frames.
 
@@ -49,7 +85,7 @@ The nucleotide sequence was analysed using NCBI ORF Finder to identify potential
 
 ![NCBI ORF Details](Results/NCBI_ORF_Finder/04_NCBI_ORF_Details.png)
 
-### 5.2 ExPASy Translate
+### 6.2 ExPASy Translate
 
 The same nucleotide sequence was submitted to ExPASy Translate to explore amino-acid translations across six reading frames.
 
@@ -63,7 +99,7 @@ The same nucleotide sequence was submitted to ExPASy Translate to explore amino-
 
 For the complete workflow screenshots and detailed observations, refer to the respective folders in the Results directory.
 
-## 6. Repository Contents
+## 7. Repository Contents
 
 - `Data/` – Contains the input nucleotide sequence in FASTA format.
 - `Results/NCBI_ORF_Finder/` – Contains screenshots documenting the NCBI ORF Finder workflow and results.
@@ -71,7 +107,7 @@ For the complete workflow screenshots and detailed observations, refer to the re
 - `Results/comparison_table.md` – Provides a comparison of the two bioinformatics tools.
 - `Results/observation.md` – Documents the dataset, analysis settings, observations, learning outcomes and conclusion.
 
-## 7. Key Learning Outcomes
+## 8. Key Learning Outcomes
 
 Through this practical exercise, I gained experience in:
 
@@ -82,19 +118,22 @@ Through this practical exercise, I gained experience in:
 - Recognizing the importance of genetic-code selection and analysis parameters.
 - Interpreting and comparing outputs from different bioinformatics tools.
 
-**Key takeaway:** Although I was already familiar with NCBI ORF Finder, exploring ExPASy Translate was a new learning experience that helped me understand how nucleotide sequences can be visualized and translated across six reading frames.
-
-## 8. References and Resources
+## 9. References and Resources
 
 1. NCBI ORF Finder: https://www.ncbi.nlm.nih.gov/orffinder/
 2. NCBI Nucleotide Database: https://www.ncbi.nlm.nih.gov/nuccore/E00696.1
 3. ExPASy Translate: https://web.expasy.org/translate/
 
-## 9. Acknowledgement
+## 10. Acknowledgement
 
-This practical exercise was inspired by the concepts introduced during an introductory webinar on ORF prediction. The exercise was independently explored and documented for learning purposes.
+This practical exercise was inspired by the concepts introduced during an introductory workshop on ORF prediction organised by SciPraX EdTech. The exercise was independently explored and documented for learning purposes.
 
-## 10. Author
+## 11. Certificate
+
+### Bioinformatics Workshop — ORF Prediction
+[View Workshop Participation Certificate (PDF)](Certificate/ORF_Prediction_Workshop_Certificate.pdf)
+
+## 12. Author
 
 **R. Harishmaa**
 
