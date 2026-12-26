@@ -1,1 +1,1 @@
-Webinar participation certificate.
+Workshop participation certificate.
